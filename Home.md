@@ -1,12 +1,12 @@
 **Welcome to the The-Maze-Of-Waze wiki!**
 
-Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat" as much as possible
+Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat"
 
-fruits (stars) with two options to play.
+as much as possible fruits (stars) with two options to play.
 
-the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to control and where he 
+the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to
 
-will move. 
+control and where he will move. 
 
 and that all only by Mouse- click.
 
