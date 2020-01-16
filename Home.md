@@ -18,4 +18,4 @@ class MyGameAlgo.
 
 The Project is include of GUI that appearance the game.
 
-We hope you will enjoy !
+**We hope you will enjoy !**
