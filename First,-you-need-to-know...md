@@ -70,31 +70,31 @@ with those algorithms we can to provide information about the graph.
 
 the properties of the interface:
 
-init- initialize graph.
+**init-** initialize graph.
 
-you can init graph from file.
+* you can init graph from file.
 
-you can save graph to file.
+* you can save graph to file.
 
-copy- deep copy of the graph.
+**copy-** deep copy of the graph.
 
-isConnected- we check if the graph is strong connected.
+**isConnected-** we check if the graph is strong connected.
 
 returns true if and only if (iff) there is a valid path from EVREY node to each other node.
 
-shortestPathDist- that function returns the length of the shortest path between src and dest.
+**shortestPathDist-** ****that function returns the length of the shortest path between src and dest.
 
-shortestPath- returns the the shortest path between src to dest - as an ordered List of nodes.
+**shortestPath-** returns the the shortest path between src to dest - as an ordered List of nodes.
 
-TSP- computes a relatively short path which visit each node in the targets List.
+**TSP-** computes a relatively short path which visit each node in the targets List.
 
-Graph_Algo- this class implements graph_algorithm and realize all the functions.
+**Graph_Algo-** this class implements graph_algorithm and realize all the functions.
 
 We make some auxiliary functions to make it better and readable, like STPRec, transPose and DFSUtil.
 
-GUI:
+**GUI:**
 
-Graph_GUI- this class represents the GUI of the project.
+**Graph_GUI-** this class represents the GUI of the project.
 
 here we "make it real". and you can see the graph on your eyes.
 
