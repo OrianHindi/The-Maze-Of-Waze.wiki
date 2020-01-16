@@ -111,10 +111,11 @@ the class allowed to display a graph, save it, run algorithms on it, and display
 
 we did functions like: print graph, add edge, add node and more.
 
+let us show you a Graph GUI example:
 
 ![GUI Example](http://www.up2me.co.il/imgs/4023274.png)
 
 
-After that all, you have to read about the game. and than- let's play and have fun!! 
+After that all, you have to read about the game. and than- let's play and have fun!! 👍 🥇 
 
 ![Welcome](http://www.up2me.co.il/imgs/67178178.png)
