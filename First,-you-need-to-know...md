@@ -1,4 +1,4 @@
-Hello user,
+**Hello user,**
 
 at this page we will explain you all the interfaces, classes and functions of the previous task, that constitutes a basis
 
@@ -11,6 +11,7 @@ The basis is constructed from five packages:
 algorithms, data structur, GUI, test and utils.
 
 let us show you the three main packages:
+
 
 **DATA STRUCTURE:**
 
@@ -28,6 +29,7 @@ edge is a line between two points.
 
 edge_data includes getters and setters of all the properties of the edge.
 
+
 the properties:
 
 **Src-** the point from which the edge get out
@@ -42,17 +44,20 @@ the properties:
 
 the class include constructors.
 
+
+
 **node_data-** this interface represents node in the graph. (point)
 
 node is a point in a graph. the nodes connected with edges.
 
 node_data includes getters and setters of all the properties of the node.
 
+
 **the properties:**
 
-**Key-**the number of the point. like ID.
+**Key-** the number of the point. like ID.
 
-**Location-**the location at (x,y,z) 3D.
+**Location-** the location at (x,y,z) 3D.
 
 **Weight-** " how much i pay to get this point ? "
 
@@ -61,6 +66,8 @@ node_data includes getters and setters of all the properties of the node.
 **Node-** this class implements node_data interface, and realize all the functions.
 
 the class include constructors.
+
+
 
 **ALGORITHMS:**
 
@@ -91,6 +98,8 @@ returns true if and only if (iff) there is a valid path from EVREY node to each 
 **Graph_Algo-** this class implements graph_algorithm and realize all the functions.
 
 We make some auxiliary functions to make it better and readable, like STPRec, transPose and DFSUtil.
+
+
 
 **GUI:**
 
