@@ -1,5 +1,7 @@
 **Welcome to the The-Maze-Of-Waze wiki!**
 
+![](https://imgur.com/a/LROHemc)
+
 Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat"
 
 as much as possible fruits (stars) with two options to play.
