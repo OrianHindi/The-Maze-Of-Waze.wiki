@@ -1,6 +1,6 @@
 **Welcome to the The-Maze-Of-Waze wiki!**
 
-![Imgur](https://imgur.com/a/LROHemc)
+![image] (https://imgur.com/a/LROHemc)
 
 Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat"
 
