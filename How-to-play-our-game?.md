@@ -37,7 +37,7 @@ the class using Thread, and including a constructors, and functions as:
 
 **updateFruits:** update the fruits on the screen (like fps)
 
-**placeRobots:** place the robots at the graph
+**placeRobots:** place the robots on the graph
 
 **findRange:** that function set the xScale and yScale of the graph. 
 
@@ -68,17 +68,23 @@ The class MyGameAlgo is the Auto option class of the game.
 
 the class including functions as:
 
-startGame:
+**startGame:** the "main" function to start the game
 
-run (Thread Override):
+**run (Thread Override):** run funciton for Thread 
 
-placeRobots:
+**placeRobots:** place the robots on the graph
 
-moveRobots:
+**moveRobots:** function to move the robots on the graph.
 
-setMyGG:
+**setMyGG:** Setter for GameGUI
 
-getNextNode:
+**getNextNode:** this function return the answer- where the robot have to move to? 
+
+* auto- by algorithms
+
+(based on algorithms to get the shortest path, inc..)
+
+* manually- by clients desire
 
 this class uses MyGameGUI class as basis.
 
