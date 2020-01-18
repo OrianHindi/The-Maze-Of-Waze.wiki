@@ -29,35 +29,59 @@ and a link to the Auto gaming option (that inside the class MyGameAlgo).
 
 the class using Thread, and including a constructors, and functions as:
 
-startGame:
-run (Thread Override):
-updateRobots:
-updateFruits:
-placeRobots:
-findRange:
-openWindow:
-moveRobots:
-findNode:
-printGraph:
-printFruit:
-printRobots:
-numOfRobs:
-Getters & Setters:
-finishGame:
+startGame: the "main" function to start the game
+
+run (Thread Override): run function for Thread
+
+updateRobots: update the robots on the screen (like fps)
+
+updateFruits: update the fruits on the screen (like fps)
+
+placeRobots: place the robots at the graph
+
+findRange: that function set the xScale and yScale of the graph. 
+
+* we split that function to RangeX RangeY and return them together here.
+
+openWindow: this function open new GUI window on the screen.
+
+moveRobots: function to move the robots on the graph.
+
+findNode: function to find a node (root on the graph) to move to.
+
+printGraph: function that print the graph GUI to the screen
+
+printFruit: function that print the fruit GUI to the screen
+
+printRobots: function that print the robots GUI to the screen
+
+numOfRobs: a function to know the number of the robots (dependent on the scenario)
+
+Getters & Setters: Getters and Setters to make the link to auto option better.
+
+finishGame: finish the game, close the window.
+
 
 ## MyGameAlgo:
 
 The class MyGameAlgo is the Auto option class of the game.
 
 the class including functions as:
+
 startGame:
+
 run (Thread Override):
+
 placeRobots:
+
 moveRobots:
+
 setMyGG:
+
 getNextNode:
 
 this class uses MyGameGUI class as basis.
+
 
 ## KML_Logger:
 
