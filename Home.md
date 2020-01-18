@@ -14,9 +14,7 @@ the second option, is the Auto, that you choose only the scenario.
 
 after the choose- everything goes automatically, and get the best Score (grade) by the algorithms
 
-that we make at the
-
-class MyGameAlgo.
+that we make at the class MyGameAlgo.
 
 The Project is include of GUI that appearance the game.
 
