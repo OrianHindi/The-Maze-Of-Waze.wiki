@@ -12,7 +12,9 @@ and that all only by Mouse- click.
 
 the second option, is the Auto, that you choose only the scenario.
 
-after the choose- everything goes automatically, and get the best Score (grade) by the algorithms that we make at the
+after the choose- everything goes automatically, and get the best Score (grade) by the algorithms
+
+that we make at the
 
 class MyGameAlgo.
 
