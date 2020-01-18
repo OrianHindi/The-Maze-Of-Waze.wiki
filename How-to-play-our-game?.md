@@ -1,4 +1,4 @@
-# Hello user,
+**Hello user,**
 
 At first, you need to know that our game is based on our previous project- Graphs.
 
