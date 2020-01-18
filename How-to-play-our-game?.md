@@ -21,20 +21,22 @@ here we will explain about the functions:
 
 ## MyGameGUI:
 
-**MyGameAlgo:**
+## MyGameAlgo:
 
-**KML_Logger:**
+## KML_Logger:
 
 
 # Elements:
 
-**RobotInterface:**
+## RobotInterface:
 
-**Robot:**
+## Robot:
 
-**FruitInterface:**
+## FruitInterface:
 
-**Fruit:**
+## Fruit:
+
+
 
 
 
