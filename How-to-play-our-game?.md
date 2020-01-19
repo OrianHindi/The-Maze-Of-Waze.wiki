@@ -13,7 +13,7 @@ to play our game, you have to run it via JAVA workspace, or via .jar file.
 The game is include GUI and algorithms, that you can control Auto or Manual mode.
 
 
-in short, how to play ?
+in short,  **how to play ?**
 
 
 Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat"
@@ -22,7 +22,7 @@ as much as possible fruits (stars).
 
 first, you have to choose scenario (between 0-23) of the game.
 
-after the scenario you will choose Auto / Manual game.
+after the scenario you will choose the type of the game, Auto / Manual game.
 
 * the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to control and where 
 he will move.
@@ -34,7 +34,7 @@ after the choose- everything goes automatically, and get the best Score (grade) 
 
 and after the game type, you need to choose a locations to place your robots.
 
-now.. **let's play !**
+now..  **let's play !**
 
 here we will explain about the functions:
 
