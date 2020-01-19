@@ -14,25 +14,22 @@ for explanation about the game, you can read in "Home" page.
 
 in short-
 
-`Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat"
 
-as much as possible fruits (stars) with two options to play.
+`Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat"`
 
-the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to
+`as much as possible fruits (stars) with two options to play.`
 
-control and where he will move.
+`* the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to`
 
-and that all only by Mouse- click.
+`control and where he will move.`
 
-the second option, is the Auto, that you choose only the scenario.
+`and that all only by Mouse- click.`
 
-after the choose- everything goes automatically, and get the best Score (grade) by the algorithms
+`* the second option, is the Auto, that you choose only the scenario.`
 
-that we make at the class MyGameAlgo.
+`after the choose- everything goes automatically, and get the best Score (grade) by the algorithms`
 
-The Project is include of GUI that appearance the game.
-
-We hope you will enjoy !`
+`that we make at the class MyGameAlgo.`
 
 
 
