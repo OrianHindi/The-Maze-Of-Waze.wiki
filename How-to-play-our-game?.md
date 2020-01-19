@@ -19,9 +19,8 @@ Our project represents a game, like Pac-man, that your characters, the robots ( 
 
 as much as possible fruits (stars) with two options to play.
 
-* the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to
-
-control and where he will move.
+* the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to control and where 
+he will move.
 
 and that all only by Mouse- click.
 
