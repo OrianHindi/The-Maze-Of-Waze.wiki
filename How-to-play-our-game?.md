@@ -10,6 +10,29 @@ you can to read in short in "First, you need to know", about the base project.
 
 to play our game, you have to run it via JAVA workspace, or via .jar file.
 
+
+> Our project represents a game, like Pac-man, that your characters, the robots ( aliens ) need to "eat"
+
+> as much as possible fruits (stars) with two options to play.
+
+> the first option, is the Manual, that you choose the scenario, place the aliens, choose which alien to
+
+> control and where he will move.
+
+> and that all only by Mouse- click.
+
+> the second option, is the Auto, that you choose only the scenario.
+
+> after the choose- everything goes automatically, and get the best Score (grade) by the algorithms
+
+> that we make at the class MyGameAlgo.
+
+> The Project is include of GUI that appearance the game.
+
+> We hope you will enjoy !
+
+
+
 The game is include GUI and algorithms, that you can control Auto or Manual mode.
 
 here we will explain about the functions:
