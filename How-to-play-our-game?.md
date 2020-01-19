@@ -34,7 +34,7 @@ after the choose- everything goes automatically, and get the best Score (grade) 
 
 and after the game type, you need to choose a locations to place your robots.
 
-now.. **let's play ! **
+now.. **let's play !**
 
 here we will explain about the functions:
 
