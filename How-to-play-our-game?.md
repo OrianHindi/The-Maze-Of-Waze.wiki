@@ -26,6 +26,8 @@ you need to success all the scenarios, level-by-level.
 
 you cant to get a level above yours, without success the previous one.
 
+* please dont try to get into a level above yours, otherwise the game will shut-down ! 
+
 first, you have to choose if you want to Login to the DataBase.
 
 after that, insert your ID (valid ID only), choose scenario (between 0-23) of the game.
