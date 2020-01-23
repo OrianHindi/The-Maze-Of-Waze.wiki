@@ -20,6 +20,12 @@ Our project represents a game, like Pac-man, that your characters, the robots ( 
 
 as much as possible fruits (stars).
 
+the game is connect to Server and Data Base, that you can to save your scores and position accout.
+
+you need to success all the scenarios, level-by-level. 
+
+you cant to get a level above yours, without success the previous one.
+
 first, you have to choose if you want to Login to the DataBase.
 
 after that, insert your ID (valid ID only), choose scenario (between 0-23) of the game.
