@@ -20,7 +20,9 @@ Our project represents a game, like Pac-man, that your characters, the robots ( 
 
 as much as possible fruits (stars).
 
-first, you have to choose scenario (between 0-23) of the game.
+first, you have to choose if you want to Login to the DataBase.
+
+after that, insert your ID (valid ID only), choose scenario (between 0-23) of the game.
 
 after the scenario you will choose the type of the game, Auto / Manual game.
 
@@ -35,6 +37,24 @@ after the choose- everything goes automatically, and get the best Score (grade) 
 and after the game type, you need to choose a locations to place your robots.
 
 now..  **let's play !**
+
+at the end of the game, you have a choise to Save a KML file, or not.
+
+with the KML file you can to see your game on Google Earth map.
+
+* Menu Bar:
+
+Game > New Game: start a new game with the same accout.
+
+Game > Finish Game: finish the game now.
+
+Game > Change Accout: change an ID account. (until the change- it's the same accout).
+
+DB > Info: insert your ID and get the info about your account:
+Your current stage, how many games you have been played, and whats your best scores.
+
+DB > Rank: see your position relative to the rest account ID's.
+
 
 here we will explain about the functions:
 
