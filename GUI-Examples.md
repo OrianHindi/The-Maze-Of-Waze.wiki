@@ -11,6 +11,7 @@ Connect to the Server Data Base:
 ![DB](http://www.up2me.co.il/imgs/75754215.png)
 
 Rank:
+
 ![Rank](http://www.up2me.co.il/imgs/36183975.png)
 
 Inserrt ID:
