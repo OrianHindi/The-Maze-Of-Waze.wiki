@@ -42,7 +42,7 @@ at the end of the game, you have a choise to Save a KML file, or not.
 
 with the KML file you can to see your game on Google Earth map.
 
-* Menu Bar:
+## Menu Bar:
 
 Game > New Game: start a new game with the same accout.
 
