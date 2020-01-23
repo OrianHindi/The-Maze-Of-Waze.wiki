@@ -10,6 +10,6 @@ you have two options for the game:
 
 * Manual game
 
-The Project is include of GUI that appearance the game.
+The Project is include of GUI that appearance the game and connection to Data Base, to see your rank and best score.
 
 **We hope you will enjoy !**
